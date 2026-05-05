@@ -1,0 +1,66 @@
+# ===== Virtual Environments =====
+venv/
+env/
+.venv/
+ENV/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Secrets / Environment Variables =====
+.env
+.env.local
+*.key
+secrets.json
+credentials.json
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== Heavy AI Models =====
+custom_finbert_model/
+*.bin
+*.pt
+*.pth
+*.h5
+*.pkl
+*.joblib
+
+# Ignore XGBoost model files except in a specific folder if you want to keep some
+*.json
+!package.json
+!package-lock.json
+
+# ===== Datasets =====
+*.csv
+*.tsv
+*.parquet
+*.feather
+data/
+datasets/
+
+# ===== Build / Distribution =====
+build/
+dist/
+*.egg
+
+# ===== Jupyter =====
+.ipynb_checkpoints/

@@ -1,0 +1,28 @@
+Folder PATH listing
+Volume serial number is BAF7-F505
+C:.
+|   struc.txt
+|   
+\---minor-main
+    |   .gitignore
+    |   AAPL_xgb_classifier_daily.json
+    |   AAPL_xgb_classifier_monthly.json
+    |   AAPL_xgb_classifier_weekly.json
+    |   AAPL_xgb_regressor_daily.json
+    |   AAPL_xgb_regressor_monthly.json
+    |   AAPL_xgb_regressor_weekly.json
+    |   main.py
+    |   NLP.py
+    |   README.md
+    |   requirements.txt
+    |   trainml.py
+    |   
+    \---scrap
+            final.py
+            final2.py
+            final3.py
+            main.py
+            main2.py
+            main3.py
+            main4.py
+            
